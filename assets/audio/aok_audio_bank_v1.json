@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "bankFile": "/assets/audio/aok_audio_bank_v1.aokbank",
+  "bankFile": "/amerikano-okey/assets/audio/aok_audio_bank_v1.aokbank",
   "generatedAt": "2026-12-25T09:57:18.136693+00:00",
   "totalAssets": 72,
   "totalBankBytes": 2807658,
@@ -13,7 +13,7 @@
     {
       "assetId": "SFX-01-V01",
       "category": "SFX-01 Tile Pickup",
-      "runtimeKey": "/assets/audio/sfx/sfx01_pickup_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx01_pickup_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 0,
       "byteLength": 13484,
@@ -34,7 +34,7 @@
     {
       "assetId": "SFX-01-V02",
       "category": "SFX-01 Tile Pickup",
-      "runtimeKey": "/assets/audio/sfx/sfx01_pickup_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx01_pickup_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 13484,
       "byteLength": 13484,
@@ -55,7 +55,7 @@
     {
       "assetId": "SFX-01-V03",
       "category": "SFX-01 Tile Pickup",
-      "runtimeKey": "/assets/audio/sfx/sfx01_pickup_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx01_pickup_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 26968,
       "byteLength": 13484,
@@ -76,7 +76,7 @@
     {
       "assetId": "SFX-01-V04",
       "category": "SFX-01 Tile Pickup",
-      "runtimeKey": "/assets/audio/sfx/sfx01_pickup_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx01_pickup_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 40452,
       "byteLength": 13484,
@@ -97,7 +97,7 @@
     {
       "assetId": "SFX-01-V05",
       "category": "SFX-01 Tile Pickup",
-      "runtimeKey": "/assets/audio/sfx/sfx01_pickup_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx01_pickup_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 53936,
       "byteLength": 13484,
@@ -118,7 +118,7 @@
     {
       "assetId": "SFX-02-V01",
       "category": "SFX-02 Tile Draw",
-      "runtimeKey": "/assets/audio/sfx/sfx02_draw_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx02_draw_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 67420,
       "byteLength": 21164,
@@ -139,7 +139,7 @@
     {
       "assetId": "SFX-02-V02",
       "category": "SFX-02 Tile Draw",
-      "runtimeKey": "/assets/audio/sfx/sfx02_draw_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx02_draw_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 88584,
       "byteLength": 21164,
@@ -160,7 +160,7 @@
     {
       "assetId": "SFX-02-V03",
       "category": "SFX-02 Tile Draw",
-      "runtimeKey": "/assets/audio/sfx/sfx02_draw_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx02_draw_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 109748,
       "byteLength": 21164,
@@ -181,7 +181,7 @@
     {
       "assetId": "SFX-02-V04",
       "category": "SFX-02 Tile Draw",
-      "runtimeKey": "/assets/audio/sfx/sfx02_draw_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx02_draw_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 130912,
       "byteLength": 21164,
@@ -202,7 +202,7 @@
     {
       "assetId": "SFX-02-V05",
       "category": "SFX-02 Tile Draw",
-      "runtimeKey": "/assets/audio/sfx/sfx02_draw_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx02_draw_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 152076,
       "byteLength": 21164,
@@ -223,7 +223,7 @@
     {
       "assetId": "SFX-03-V01",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 173240,
       "byteLength": 20702,
@@ -244,7 +244,7 @@
     {
       "assetId": "SFX-03-V02",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 193942,
       "byteLength": 20702,
@@ -265,7 +265,7 @@
     {
       "assetId": "SFX-03-V03",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 214644,
       "byteLength": 20702,
@@ -286,7 +286,7 @@
     {
       "assetId": "SFX-03-V04",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 235346,
       "byteLength": 20702,
@@ -307,7 +307,7 @@
     {
       "assetId": "SFX-03-V05",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 256048,
       "byteLength": 20702,
@@ -328,7 +328,7 @@
     {
       "assetId": "SFX-03-V06",
       "category": "SFX-03 Tile Place on Rack",
-      "runtimeKey": "/assets/audio/sfx/sfx03_place_rack_06.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx03_place_rack_06.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 276750,
       "byteLength": 20702,
@@ -349,7 +349,7 @@
     {
       "assetId": "SFX-04-V01",
       "category": "SFX-04 Tile Place on Felt",
-      "runtimeKey": "/assets/audio/sfx/sfx04_place_felt_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx04_place_felt_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 297452,
       "byteLength": 19244,
@@ -370,7 +370,7 @@
     {
       "assetId": "SFX-04-V02",
       "category": "SFX-04 Tile Place on Felt",
-      "runtimeKey": "/assets/audio/sfx/sfx04_place_felt_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx04_place_felt_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 316696,
       "byteLength": 19244,
@@ -391,7 +391,7 @@
     {
       "assetId": "SFX-04-V03",
       "category": "SFX-04 Tile Place on Felt",
-      "runtimeKey": "/assets/audio/sfx/sfx04_place_felt_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx04_place_felt_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 335940,
       "byteLength": 19244,
@@ -412,7 +412,7 @@
     {
       "assetId": "SFX-04-V04",
       "category": "SFX-04 Tile Place on Felt",
-      "runtimeKey": "/assets/audio/sfx/sfx04_place_felt_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx04_place_felt_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 355184,
       "byteLength": 19244,
@@ -433,7 +433,7 @@
     {
       "assetId": "SFX-04-V05",
       "category": "SFX-04 Tile Place on Felt",
-      "runtimeKey": "/assets/audio/sfx/sfx04_place_felt_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx04_place_felt_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 374428,
       "byteLength": 19244,
@@ -454,7 +454,7 @@
     {
       "assetId": "SFX-05-V01",
       "category": "SFX-05 Tile-to-Tile Contact",
-      "runtimeKey": "/assets/audio/sfx/sfx05_tile_contact_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx05_tile_contact_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 393672,
       "byteLength": 9174,
@@ -475,7 +475,7 @@
     {
       "assetId": "SFX-05-V02",
       "category": "SFX-05 Tile-to-Tile Contact",
-      "runtimeKey": "/assets/audio/sfx/sfx05_tile_contact_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx05_tile_contact_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 402846,
       "byteLength": 10848,
@@ -496,7 +496,7 @@
     {
       "assetId": "SFX-05-V03",
       "category": "SFX-05 Tile-to-Tile Contact",
-      "runtimeKey": "/assets/audio/sfx/sfx05_tile_contact_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx05_tile_contact_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 413694,
       "byteLength": 7786,
@@ -517,7 +517,7 @@
     {
       "assetId": "SFX-05-V04",
       "category": "SFX-05 Tile-to-Tile Contact",
-      "runtimeKey": "/assets/audio/sfx/sfx05_tile_contact_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx05_tile_contact_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 421480,
       "byteLength": 8180,
@@ -538,7 +538,7 @@
     {
       "assetId": "SFX-05-V05",
       "category": "SFX-05 Tile-to-Tile Contact",
-      "runtimeKey": "/assets/audio/sfx/sfx05_tile_contact_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx05_tile_contact_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 429660,
       "byteLength": 14444,
@@ -559,7 +559,7 @@
     {
       "assetId": "SFX-06-V01",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 444104,
       "byteLength": 19730,
@@ -580,7 +580,7 @@
     {
       "assetId": "SFX-06-V02",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 463834,
       "byteLength": 23084,
@@ -601,7 +601,7 @@
     {
       "assetId": "SFX-06-V03",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 486918,
       "byteLength": 23084,
@@ -622,7 +622,7 @@
     {
       "assetId": "SFX-06-V04",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 510002,
       "byteLength": 23084,
@@ -643,7 +643,7 @@
     {
       "assetId": "SFX-06-V05",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 533086,
       "byteLength": 23084,
@@ -664,7 +664,7 @@
     {
       "assetId": "SFX-06-V06",
       "category": "SFX-06 Tile Slide",
-      "runtimeKey": "/assets/audio/sfx/sfx06_slide_06.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx06_slide_06.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 556170,
       "byteLength": 23084,
@@ -685,7 +685,7 @@
     {
       "assetId": "SFX-07-V01",
       "category": "SFX-07 Tile Discard",
-      "runtimeKey": "/assets/audio/sfx/sfx07_discard_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx07_discard_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 579254,
       "byteLength": 16844,
@@ -706,7 +706,7 @@
     {
       "assetId": "SFX-07-V02",
       "category": "SFX-07 Tile Discard",
-      "runtimeKey": "/assets/audio/sfx/sfx07_discard_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx07_discard_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 596098,
       "byteLength": 16844,
@@ -727,7 +727,7 @@
     {
       "assetId": "SFX-07-V03",
       "category": "SFX-07 Tile Discard",
-      "runtimeKey": "/assets/audio/sfx/sfx07_discard_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx07_discard_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 612942,
       "byteLength": 16844,
@@ -748,7 +748,7 @@
     {
       "assetId": "SFX-07-V04",
       "category": "SFX-07 Tile Discard",
-      "runtimeKey": "/assets/audio/sfx/sfx07_discard_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx07_discard_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 629786,
       "byteLength": 16844,
@@ -769,7 +769,7 @@
     {
       "assetId": "SFX-07-V05",
       "category": "SFX-07 Tile Discard",
-      "runtimeKey": "/assets/audio/sfx/sfx07_discard_05.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx07_discard_05.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 646630,
       "byteLength": 16844,
@@ -790,7 +790,7 @@
     {
       "assetId": "SFX-08-V01",
       "category": "SFX-08 Meld Placement",
-      "runtimeKey": "/assets/audio/sfx/sfx08_meld_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx08_meld_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 663474,
       "byteLength": 34044,
@@ -811,7 +811,7 @@
     {
       "assetId": "SFX-08-V02",
       "category": "SFX-08 Meld Placement",
-      "runtimeKey": "/assets/audio/sfx/sfx08_meld_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx08_meld_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 697518,
       "byteLength": 35594,
@@ -832,7 +832,7 @@
     {
       "assetId": "SFX-08-V03",
       "category": "SFX-08 Meld Placement",
-      "runtimeKey": "/assets/audio/sfx/sfx08_meld_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx08_meld_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 733112,
       "byteLength": 33184,
@@ -853,7 +853,7 @@
     {
       "assetId": "SFX-09-V01",
       "category": "SFX-09 Tile Processing",
-      "runtimeKey": "/assets/audio/sfx/sfx09_layoff_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx09_layoff_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 766296,
       "byteLength": 20012,
@@ -874,7 +874,7 @@
     {
       "assetId": "SFX-09-V02",
       "category": "SFX-09 Tile Processing",
-      "runtimeKey": "/assets/audio/sfx/sfx09_layoff_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx09_layoff_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 786308,
       "byteLength": 20012,
@@ -895,7 +895,7 @@
     {
       "assetId": "SFX-09-V03",
       "category": "SFX-09 Tile Processing",
-      "runtimeKey": "/assets/audio/sfx/sfx09_layoff_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx09_layoff_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 806320,
       "byteLength": 20012,
@@ -916,7 +916,7 @@
     {
       "assetId": "SFX-09-V04",
       "category": "SFX-09 Tile Processing",
-      "runtimeKey": "/assets/audio/sfx/sfx09_layoff_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx09_layoff_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 826332,
       "byteLength": 20012,
@@ -937,7 +937,7 @@
     {
       "assetId": "SFX-10-V01",
       "category": "SFX-10 Tile Shuffle",
-      "runtimeKey": "/assets/audio/sfx/sfx10_shuffle_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx10_shuffle_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 846344,
       "byteLength": 110442,
@@ -958,7 +958,7 @@
     {
       "assetId": "SFX-10-V02",
       "category": "SFX-10 Tile Shuffle",
-      "runtimeKey": "/assets/audio/sfx/sfx10_shuffle_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx10_shuffle_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 956786,
       "byteLength": 110442,
@@ -979,7 +979,7 @@
     {
       "assetId": "SFX-10-V03",
       "category": "SFX-10 Tile Shuffle",
-      "runtimeKey": "/assets/audio/sfx/sfx10_shuffle_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx10_shuffle_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1067228,
       "byteLength": 110442,
@@ -1000,7 +1000,7 @@
     {
       "assetId": "SFX-11-V01",
       "category": "SFX-11 Tile Distribution",
-      "runtimeKey": "/assets/audio/sfx/sfx11_distribute_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx11_distribute_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1177670,
       "byteLength": 62444,
@@ -1021,7 +1021,7 @@
     {
       "assetId": "SFX-11-V02",
       "category": "SFX-11 Tile Distribution",
-      "runtimeKey": "/assets/audio/sfx/sfx11_distribute_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx11_distribute_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1240114,
       "byteLength": 62444,
@@ -1042,7 +1042,7 @@
     {
       "assetId": "SFX-11-V03",
       "category": "SFX-11 Tile Distribution",
-      "runtimeKey": "/assets/audio/sfx/sfx11_distribute_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx11_distribute_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1302558,
       "byteLength": 62444,
@@ -1063,7 +1063,7 @@
     {
       "assetId": "SFX-12-V01",
       "category": "SFX-12 Hand Finish",
-      "runtimeKey": "/assets/audio/sfx/sfx12_finish_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx12_finish_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1365002,
       "byteLength": 20702,
@@ -1084,7 +1084,7 @@
     {
       "assetId": "SFX-12-V02",
       "category": "SFX-12 Hand Finish",
-      "runtimeKey": "/assets/audio/sfx/sfx12_finish_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx12_finish_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1385704,
       "byteLength": 32072,
@@ -1105,7 +1105,7 @@
     {
       "assetId": "SFX-12-V03",
       "category": "SFX-12 Hand Finish",
-      "runtimeKey": "/assets/audio/sfx/sfx12_finish_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/sfx/sfx12_finish_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1417776,
       "byteLength": 33040,
@@ -1126,7 +1126,7 @@
     {
       "assetId": "AMB-SEA-01",
       "category": "Ambience Base Sea Loop",
-      "runtimeKey": "/assets/audio/ambience/amb_sea_loop.ogg",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_sea_loop.ogg",
       "runtimeFormat": "OGG Opus Stereo (48 kHz)",
       "offset": 1450816,
       "byteLength": 66813,
@@ -1147,7 +1147,7 @@
     {
       "assetId": "AMB-WIND-01",
       "category": "Ambience Evening Wind Loop",
-      "runtimeKey": "/assets/audio/ambience/amb_wind_loop.ogg",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_wind_loop.ogg",
       "runtimeFormat": "OGG Opus Stereo (48 kHz)",
       "offset": 1517629,
       "byteLength": 94335,
@@ -1168,7 +1168,7 @@
     {
       "assetId": "AMB-FOLIAGE-01",
       "category": "Ambience Olive Foliage Loop",
-      "runtimeKey": "/assets/audio/ambience/amb_foliage_loop.ogg",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_foliage_loop.ogg",
       "runtimeFormat": "OGG Opus Stereo (48 kHz)",
       "offset": 1611964,
       "byteLength": 34978,
@@ -1189,7 +1189,7 @@
     {
       "assetId": "AMB-BIRD-01",
       "category": "Ambience Distant Coastal Bird",
-      "runtimeKey": "/assets/audio/ambience/amb_bird_01.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_bird_01.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1646942,
       "byteLength": 230444,
@@ -1210,7 +1210,7 @@
     {
       "assetId": "AMB-BIRD-02",
       "category": "Ambience Distant Coastal Bird",
-      "runtimeKey": "/assets/audio/ambience/amb_bird_02.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_bird_02.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 1877386,
       "byteLength": 268844,
@@ -1231,7 +1231,7 @@
     {
       "assetId": "AMB-BIRD-03",
       "category": "Ambience Distant Coastal Bird",
-      "runtimeKey": "/assets/audio/ambience/amb_bird_03.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_bird_03.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2146230,
       "byteLength": 211244,
@@ -1252,7 +1252,7 @@
     {
       "assetId": "AMB-BIRD-04",
       "category": "Ambience Distant Coastal Bird",
-      "runtimeKey": "/assets/audio/ambience/amb_bird_04.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_bird_04.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2357474,
       "byteLength": 230444,
@@ -1273,7 +1273,7 @@
     {
       "assetId": "AMB-EVENING-01",
       "category": "Ambience Evening Nature Layer",
-      "runtimeKey": "/assets/audio/ambience/amb_evening_nature_loop.ogg",
+      "runtimeKey": "/amerikano-okey/assets/audio/ambience/amb_evening_nature_loop.ogg",
       "runtimeFormat": "OGG Opus Stereo (48 kHz)",
       "offset": 2587918,
       "byteLength": 43322,
@@ -1294,7 +1294,7 @@
     {
       "assetId": "UI-TURN",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_turn_your.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_turn_your.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2631240,
       "byteLength": 12122,
@@ -1315,7 +1315,7 @@
     {
       "assetId": "UI-INVALID",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_invalid.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_invalid.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2643362,
       "byteLength": 10042,
@@ -1336,7 +1336,7 @@
     {
       "assetId": "UI-CAN-OPEN",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_can_open.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_can_open.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2653404,
       "byteLength": 27834,
@@ -1357,7 +1357,7 @@
     {
       "assetId": "UI-OPEN-OK",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_open_success.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_open_success.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2681238,
       "byteLength": 43244,
@@ -1378,7 +1378,7 @@
     {
       "assetId": "UI-ROUND-WIN",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_round_win.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_round_win.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2724482,
       "byteLength": 24828,
@@ -1399,7 +1399,7 @@
     {
       "assetId": "UI-ROUND-LOSE",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_round_lose.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_round_lose.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2749310,
       "byteLength": 7390,
@@ -1420,7 +1420,7 @@
     {
       "assetId": "UI-MATCH-WIN",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_match_win.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_match_win.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2756700,
       "byteLength": 25110,
@@ -1441,7 +1441,7 @@
     {
       "assetId": "UI-MATCH-LOSE",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_match_lose.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_match_lose.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2781810,
       "byteLength": 7340,
@@ -1462,7 +1462,7 @@
     {
       "assetId": "UI-CLICK",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_click.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_click.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2789150,
       "byteLength": 1124,
@@ -1483,7 +1483,7 @@
     {
       "assetId": "UI-CONFIRM",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_confirm.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_confirm.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2790274,
       "byteLength": 11520,
@@ -1504,7 +1504,7 @@
     {
       "assetId": "UI-CANCEL",
       "category": "UI & Game Feedback",
-      "runtimeKey": "/assets/audio/ui/ui_cancel.wav",
+      "runtimeKey": "/amerikano-okey/assets/audio/ui/ui_cancel.wav",
       "runtimeFormat": "WAV PCM 16-bit Mono (48 kHz)",
       "offset": 2801794,
       "byteLength": 5864,
